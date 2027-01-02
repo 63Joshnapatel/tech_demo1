@@ -1,0 +1,18 @@
+WHERE TO EDIT
+
+Page text and layout    sections/<page>/  (one file per section)
+Page files              index.php, about.php, product_crm.php ...
+Top menu                include/tv_navbar.php
+Mobile menu             include/tv_drawer.php
+Search box              include/tv_search.php
+Footer                  include/tv_footer_links.php
+WhatsApp, call, popups  include/tv_widgets.php
+Styles for one page     css/pages/<page>.css
+Styles for all pages    css/common/  (keep the number order)
+Script for one page     js/pages/<page>.js
+Shared scripts          js/common/
+
+<page> names: home about services career contact portfolio legal crm hrms mysociety
+event smcrm khata mycompany erp oduxai hrmsai yatrabot
+
+
